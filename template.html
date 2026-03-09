@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essen 亲子出行全年规划 (带2.5岁幼儿)</title>
+  <style>
+/* CSS_PLACEHOLDER */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Essen 亲子出行规划师</h1>
+    <p>专为 2.5 岁幼儿家庭定制的 12 个月旅行日历，覆盖本地游、短途自驾、长途精选及欧洲飞行。</p>
+  </header>
+
+  <div class="container app-layout">
+    <div class="quick-decisions">
+      <h3>💡 家长快速决策</h3>
+      <div class="decision-tags">
+        <button class="d-tag" data-scenario="half-day-rain">只有半天且下雨</button>
+        <button class="d-tag" data-scenario="burn-energy">天气好，想让孩子放电</button>
+        <button class="d-tag" data-scenario="lazy-fly">想体验一次轻松飞行</button>
+        <button class="d-tag" data-scenario="long-drive">不想飞，查看 5 个长途自驾精选</button>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <div>
+        <label style="font-weight: 600; font-size: 0.9rem; color: #64748b; margin-bottom: 0.5rem; display: block;">选择月份</label>
+        <div class="months-nav" id="month-nav">
+          <!-- JS 注入月份按钮 -->
+        </div>
+      </div>
+      
+      <div>
+        <label style="font-weight: 600; font-size: 0.9rem; color: #64748b; margin-bottom: 0.5rem; display: block;">地点类型</label>
+        <div class="type-filters">
+          <label><input type="checkbox" class="type-checkbox" value="本地/周边" checked> 本地/周边 (当日往返)</label>
+          <label><input type="checkbox" class="type-checkbox" value="全德短途" checked> 全德短途 (1-3天)</label>
+          <label><input type="checkbox" class="type-checkbox" value="欧洲飞机" checked> 欧洲飞机 (短途飞行)</label>
+        </div>
+      </div>
+      
+      <div>
+        <label style="font-weight: 600; font-size: 0.9rem; color: #64748b; margin-bottom: 0.5rem; display: block;">快速标签</label>
+        <div class="type-filters">
+          <label><input type="checkbox" class="tag-checkbox" value="室内"> 室内</label>
+          <label><input type="checkbox" class="tag-checkbox" value="室外"> 室外</label>
+          <label><input type="checkbox" class="tag-checkbox" value="推车友好"> 推车友好</label>
+          <label><input type="checkbox" class="tag-checkbox" value="动物相关"> 动物相关</label>
+          <label><input type="checkbox" class="tag-checkbox" value="放电"> 放电</label>
+          <label><input type="checkbox" class="tag-checkbox" value="躺平"> 适合躺平</label>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <div id="regular-drives">
+        <h2 class="section-title">本月推荐地点</h2>
+        <div class="cards-grid" id="cards-grid">
+          <!-- JS 注入卡片 -->
+        </div>
+      </div>
+
+      <div id="premium-drives" class="hidden">
+        <h2 class="section-title">⭐ 5个优质长途自驾精选库 (3-12小时车程)</h2>
+        <div class="cards-grid" id="premium-grid">
+          <!-- JS 注入年度自驾推荐 -->
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <footer>
+    <p>⚠️ 免责声明：价格、开放时间、航班和天气等信息可能随时间变化，出发前请再次核实官网。带 2.5 岁幼儿旅行请随时根据孩子的情绪和体能调整行程，预留充足的休息时间。</p>
+  </footer>
+
+  <script>
+// DATA_PLACEHOLDER
+// JS_PLACEHOLDER
+  </script>
+</body>
+</html>
