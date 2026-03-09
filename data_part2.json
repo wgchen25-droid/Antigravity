@@ -1,7 +1,9 @@
 [
   {
     "name": "Wuppertal Schwebebahn & 动物园",
+    "name_de": "Wuppertaler Schwebebahn & Zoo",
     "location": "Wuppertal (距 Essen 40 分钟)",
+    "location_de": "Wuppertal (ca. 40 Min. von Essen)",
     "months": [
       "May",
       "Jun",
@@ -10,12 +12,19 @@
       "Sep"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "世界上独一无二的悬挂式单轨电车，2.5岁男孩的车迷狂欢，结合沿坡而建的动物园是一日游绝配。",
+    "reason_de": "Die weltweit einzigartige Schwebebahn ist ein Highlight für kleine Fahrzeug-Fans. Kombiniert mit dem Hangzoo ein ideales Ausflugsziel.",
     "howToGo": "从 Essen 坐火车 40 分钟直接到 Wuppertal Hbf，无缝换乘悬挂列车。比自驾更有体验感。",
+    "howToGo_de": "Ab Essen ca. 40 Min. mit dem Zug bis Wuppertal Hbf, dann direkt in die Schwebebahn umsteigen. Erlebnisreicher als mit dem Auto.",
     "cost": "只需买车票及动物园门票 (成人 18.5€)",
+    "cost_de": "Fahrtkosten + Zooeintritt (Erwachsene 18,50€).",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "晴天最佳，阴天也不错",
+    "weather_de": "Sonne optimal, auch bei Bewölkung gut.",
     "toddlerFit": "极速放电。悬挂电车体验满分，动物园虽然有坡度但推车友好。",
+    "toddlerFit_de": "Viel zu entdecken. Schwebebahn-Fahrt macht Spaß, der Zoo ist trotz Hanglage kinderwagenfreundlich.",
     "difficulty": 2,
     "tags": [
       "室外",
@@ -23,11 +32,20 @@
       "动物相关",
       "放电",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Halbtagesausflug",
+      "Zoo",
+      "Auspowern",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Revierpark Nienhausen / Gysenberg",
+    "name_de": "Revierpark Nienhausen / Gysenberg",
     "location": "Gelsenkirchen / Herne",
+    "location_de": "Gelsenkirchen / Herne",
     "months": [
       "May",
       "Jun",
@@ -36,23 +54,38 @@
       "Sep"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "如果不想出远门，鲁尔区的老牌休闲公园到了5月非常舒服，有免费的 Wasserspielplatz。",
+    "reason_de": "Entspannung direkt im Revier. Im Mai ideal mit kostenlosen Wasserspielplätzen für Kinder.",
     "howToGo": "自驾 15 分钟，停车不要钱或很低",
+    "howToGo_de": "15 Min. mit dem Auto, Parken kostenlos oder sehr günstig.",
     "cost": "几近免费",
+    "cost_de": "Nahezu kostenlos.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "只需温暖晴天",
+    "weather_de": "Sonniges, warmes Wetter erforderlich.",
     "toddlerFit": "带上换洗衣物毛巾玩泥池和水滑梯，周边大草坪可野餐",
+    "toddlerFit_de": "Matschanlage und Wasserspiele, große Wiesen für Picknick.",
     "difficulty": 1,
     "tags": [
       "室外",
       "半日游",
       "放电",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Halbtagesausflug",
+      "Auspowern",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "De Efteling (艾夫特琳童话乐园)",
+    "name_de": "De Efteling (Freizeitpark)",
     "location": "荷兰 Kaatsheuvel (距 Essen 1.5-2 小时)",
+    "location_de": "Kaatsheuvel, Niederlande (ca. 1,5-2 Std. von Essen)",
     "months": [
       "May",
       "Jun",
@@ -60,48 +93,80 @@
       "Oct"
     ],
     "type": "全德短途",
+    "type_de": "Deutschland Kurzreise",
     "reason": "欧洲最棒的童话主题乐园，比迪士尼更梦幻且适合低龄儿童，物价也比迪士尼人道。",
+    "reason_de": "Einer der schönsten Märchenparks Europas. Traumhafter und oft besser für kleinere Kinder geeignet als Disneyland.",
     "howToGo": "自驾直达",
+    "howToGo_de": "Auto direkt bis zum Park.",
     "cost": "门票 40-50€/人，园内餐饮合理",
+    "cost_de": "Eintritt 40-50€ p.P., Gastronomie vor Ort fair.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "一定要晴天或多云去，避免大雨",
+    "weather_de": "Sonniges oder leicht bewölktes Wetter bevorzugt.",
     "toddlerFit": "童话森林 (Sprookjesbos) 是神作，推车走在森林里看各种真实会动的童话场景，大量慢速低龄游乐设施",
+    "toddlerFit_de": "Der Märchenwald ist fantastisch für Kleinkinder, viele ruhige Fahrgeschäfte.",
     "difficulty": 3,
     "tags": [
       "室外",
       "一日游",
       "周末游",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Tagesausflug",
+      "Wochenendtrip",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Burgas / Varna (保加利亚黑海边)",
+    "name_de": "Burgas / Varna (Schwarzes Meer, Bulgarien)",
     "location": "保加利亚 (黑海之滨)",
+    "location_de": "Bulgarien (Schwarzküste)",
     "months": [
       "May",
       "Jun",
       "Sep"
     ],
     "type": "欧洲飞机",
+    "type_de": "Europa Flugreise",
     "reason": "性价比极高的 All-Inclusive (全包度假村) 目的地。不用做饭，彻底躺平。",
+    "reason_de": "Top Preis-Leistungs-Verhältnis für All-Inclusive-Urlaub. Entspannung pur ohne Kochen.",
     "howToGo": "距 DTM/DUS 约 2.5 小时直飞。非常推荐机场大巴直达度假区。",
+    "howToGo_de": "Ca. 2,5 Std. Direktflug ab DUS/DTM. Transferbus zum Resort empfohlen.",
     "cost": "相比西班牙/希腊，只需半价即可享受 4星级全包家庭酒店。",
+    "cost_de": "Deutlich günstiger als Spanien/Griechenland für 4-Sterne All-Inclusive.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "初夏 25度 刚刚好",
+    "weather_de": "Frühsommerlich, ca. 25 Grad.",
     "toddlerFit": "选择有 Kinder-pool 和游乐场的星级酒店，饿了随时去餐吧吃东西，简直是带娃天堂",
+    "toddlerFit_de": "Kinderpools und Spielplätze im Hotel, Verpflegung rund um die Uhr – sorglos mit Kleinkind.",
     "difficulty": 2,
     "flyNotes": "飞行短，落地基本纯躺，极大避免带娃路途崩溃",
+    "flyNotes_de": "Kurzer Flug, danach pure Entspannung im Resort.",
     "tags": [
       "室外",
       "海边",
       "躲避阴冷",
       "躺平",
       "飞行友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Strand",
+      "Sonne tanken",
+      "Entspannung",
+      "Flugtauglich"
     ]
   },
   {
     "name": "Sea Life Oberhausen & Centro",
+    "name_de": "Sea Life Oberhausen & Centro",
     "location": "Oberhausen (距 Essen 15 分钟)",
+    "location_de": "Oberhausen (ca. 15 Min. von Essen)",
     "months": [
       "Jun",
       "Jul",
@@ -111,46 +176,76 @@
       "Dec"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "室内水族馆 + 超大型室内游乐场 Legoland Discovery/Centro 综合体。无论下雨还是烈日都完美适配。",
+    "reason_de": "Kombination aus Aquarium und Indoorspielplatz (Legoland Discovery). Perfekt bei jedem Wetter.",
     "howToGo": "自驾 15 分钟，Centro 海量免费停车位",
+    "howToGo_de": "15 Min. mit dem Auto, viele Gratis-Parkplätze am Centro.",
     "cost": "门票稍贵 (网上联票)，可考虑充值年卡",
+    "cost_de": "Eintritt etwas teurer (Kombitickets online!), Jahreskarten lohnen sich.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "全天候（躲避暴雨绝佳）",
+    "weather_de": "Allwettertauglich (ideal bei Regen).",
     "toddlerFit": "光影隧道和玻璃水族箱对视觉吸引极大；周边配套餐馆、母婴室极度完善；累了随时撤退",
+    "toddlerFit_de": "Aquarien faszinieren Kinder, Top-Infrastruktur im Einkaufszentrum (Wickelräume etc.).",
     "difficulty": 1,
     "tags": [
       "室内",
       "动物相关",
       "推车友好",
       "半日游"
+    ],
+    "tags_de": [
+      "Indoor",
+      "Zoo",
+      "Kinderwagenfreundlich",
+      "Halbtagesausflug"
     ]
   },
   {
     "name": "Schloss Beck 亲子游乐园",
+    "name_de": "Freizeitpark Schloss Beck",
     "location": "Bottrop (与 Movie Park 紧邻)",
+    "location_de": "Bottrop (direkt neben Movie Park)",
     "months": [
       "Jun",
       "Jul",
       "Aug"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "专门针对低龄 (3-8岁) 的老派游乐场，没有Movie Park的喧闹，但有无死角的低龄设施。",
+    "reason_de": "Ideal für kleinere Kinder (3-8 Jahre). Weniger Trubel als nebenan, dafür viele passende Fahrgeschäfte.",
     "howToGo": "自驾 20 分钟",
+    "howToGo_de": "20 Min. mit dem Auto.",
     "cost": "15€左右",
+    "cost_de": "Ca. 15€.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "需要晴天",
+    "weather_de": "Sonniges Wetter erforderlich.",
     "toddlerFit": "各种投币式骑乘玩具(已含门票内)、旋转木马、温和过山车、树林里的木头滑梯",
+    "toddlerFit_de": "Karussells, flache Achterbahnen und viele Spielbereiche im Wald.",
     "difficulty": 1,
     "tags": [
       "室外",
       "放电",
       "一日游",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Auspowern",
+      "Tagesausflug",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Trier & Mosel 特里尔摩泽尔河谷",
+    "name_de": "Trier & Moseltal",
     "location": "Trier/Mosel (距 Essen 2.5 小时)",
+    "location_de": "Trier/Mosel (ca. 2,5 Std. von Essen)",
     "months": [
       "Jun",
       "Jul",
@@ -158,67 +253,112 @@
       "Sep"
     ],
     "type": "全德短途",
+    "type_de": "Deutschland Kurzreise",
     "reason": "带娃的轻旅行，沿河风景优美，可以坐游船，不用爬山。",
+    "reason_de": "Entspannte Reise mit schöner Flusslandschaft, Schifffahrten möglich ohne anstrengendes Klettern.",
     "howToGo": "自驾走 A1，沿途路况不错",
+    "howToGo_de": "Auto über die A1, gute Verbindung.",
     "cost": "中等 (当地酒庄、民宿众多)",
+    "cost_de": "Mittlere Kosten für Pensionen und Weingüter.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "晴天或薄云最佳",
+    "weather_de": "Sonne oder leichte Bewölkung.",
     "toddlerFit": "特里尔市中心黑化门附近步行街推车散步；坐摩泽尔河平稳游船吹风，孩子通常很喜欢水面",
+    "toddlerFit_de": "Fußgängerzone in Trier ideal für Kinderwagen, ruhige Bootstouren auf der Mosel.",
     "difficulty": 2,
     "tags": [
       "室外",
       "周末游",
       "推车友好",
       "躺平"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Wochenendtrip",
+      "Kinderwagenfreundlich",
+      "Entspannung"
     ]
   },
   {
     "name": "Sardinien 撒丁岛 (Alghero 或 Olbia)",
+    "name_de": "Sardinien (Alghero oder Olbia)",
     "location": "意大利",
+    "location_de": "Italien",
     "months": [
       "Jun",
       "Sep"
     ],
     "type": "欧洲飞机",
+    "type_de": "Europa Flugreise",
     "reason": "被称为欧洲的加勒比，拥有果冻海。6月海水已暖但不至于太晒太挤。",
+    "reason_de": "Die 'Karibik Europas' mit glasklarem Wasser. Im Juni angenehm warm, aber noch nicht zu voll.",
     "howToGo": "CGN 或 DUS 飞往 Olbia/Cagliari，约 2 小时",
+    "howToGo_de": "Flug ab CGN/DUS ca. 2 Std. nach Olbia oder Cagliari.",
     "cost": "机票中等，租车+住宿略高",
+    "cost_de": "Flüge moderat, Mietwagen und Unterkunft etwas teurer.",
     "budgetLevel": "稍高预算",
+    "budgetLevel_de": "Gehobenes Budget",
     "weather": "地中海初夏，舒适且水温刚好",
+    "weather_de": "Mediterraner Frühsommer, ideales Wasser.",
     "toddlerFit": "极浅的海滩对幼儿游泳/涉水极度友好，必须租车，找一个固定住宿，减少搬迁",
+    "toddlerFit_de": "Flach abfallende Strände ideal für Kleinkinder. Mietwagen zwingend erforderlich.",
     "difficulty": 3,
     "flyNotes": "撒丁岛基建较欧洲大陆略旧，必须带安全座椅并且尽量减少跑景点，以单海滩躺平为主",
+    "flyNotes_de": "Kindersitz mitnehmen, Fokus auf Strand statt Sightseeing.",
     "tags": [
       "室外",
       "海边",
       "躺平",
       "飞行友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Strand",
+      "Entspannung",
+      "Flugtauglich"
     ]
   },
   {
     "name": "Landschaftspark Duisburg-Nord",
+    "name_de": "Landschaftspark Duisburg-Nord",
     "location": "Duisburg",
+    "location_de": "Duisburg",
     "months": [
       "Jul",
       "Aug"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "夏天傍晚去钢铁公园非常凉快，有给孩子玩沙玩的滑梯，或者晚上看灯光。",
+    "reason_de": "Abends herrlich kühl, Industriekultur mit Rutschen und toller Lichtinszenierung.",
     "howToGo": "自驾 25 分钟，停车免费且好找",
+    "howToGo_de": "25 Min. mit dem Auto, Gratis-Parkplätze.",
     "cost": "免费入园",
+    "cost_de": "Eintritt frei.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "傍晚凉爽去最佳，白天会比较晒",
+    "weather_de": "Abends am schönsten, tagsüber sehr sonnig.",
     "toddlerFit": "推车友好，工业风废土可以激起巨大好奇心，适合半躺平乱逛",
+    "toddlerFit_de": "Kinderwagenfreundlich, viel Platz zum Entdecken und Herumlaufen.",
     "difficulty": 1,
     "tags": [
       "室外",
       "半日游",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Halbtagesausflug",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Kemnader See 划船与环湖小火车",
+    "name_de": "Kemnader See - Tretboot & Parkbahn",
     "location": "Bochum边界",
+    "location_de": "Bochum (Grenze zu Witten)",
     "months": [
       "May",
       "Jun",
@@ -226,34 +366,55 @@
       "Aug"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "夏天很舒服的近水休闲地，有大量家庭踩脚踏船",
+    "reason_de": "Beliebtes Naherholungsgebiet im Sommer, ideal für Tretbootfahrten mit der Familie.",
     "howToGo": "自驾 25 分钟",
+    "howToGo_de": "25 Min. mit dem Auto.",
     "cost": "仅需租船费",
+    "cost_de": "Kosten für Tretboot-Verleih.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "夏季晴天",
+    "weather_de": "Sonniges Sommerwetter.",
     "toddlerFit": "让孩子穿救生衣坐在脚踏船(Tretboot)里，家长踩，孩子喂鸭子。",
+    "toddlerFit_de": "Tretbootfahren mit Kind (Schwimmweste!), Enten am See beobachten.",
     "difficulty": 1,
     "tags": [
       "室外",
       "湖区",
       "半日游"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "See",
+      "Halbtagesausflug"
     ]
   },
   {
     "name": "Eifel Nationalpark",
+    "name_de": "Nationalpark Eifel",
     "location": "Aachen南部 (距 Essen 1.5 - 2 小时)",
+    "location_de": "Südlich von Aachen (ca. 1,5-2 Std. von Essen)",
     "months": [
       "Jul",
       "Aug",
       "Sep"
     ],
     "type": "全德短途",
+    "type_de": "Deutschland Kurzreise",
     "reason": "夏季避暑的森林秘境，短途亲子轻徒步和看野生鹿的好去处。",
+    "reason_de": "Kühler Wald im Sommer, ideal für kleine Familienwanderungen und Wildbeobachtungen.",
     "howToGo": "强推自驾，只有自驾方便",
+    "howToGo_de": "Auto dringend empfohlen.",
     "cost": "住林中小屋/特色木屋约 150€/晚",
+    "cost_de": "Ferienhaus ca. 150€/Nacht.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "晴天进山最佳，树荫多极凉快",
+    "weather_de": "Sonniges Wetter optimal, viel Schatten im Wald.",
     "toddlerFit": "挑极其平缓的环湖步道 (如 Rursee)，用推车或背带，呼吸新鲜空气，带孩子接近纯自然",
+    "toddlerFit_de": "Flache Wege (z.B. am Rursee) ideal für Kinderwagen.",
     "difficulty": 3,
     "tags": [
       "室外",
@@ -261,57 +422,98 @@
       "自驾友好",
       "推车友好",
       "周末游"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Berge/Wald",
+      "Autoreise",
+      "Kinderwagenfreundlich",
+      "Wochenendtrip"
     ]
   },
   {
     "name": "Norwegen (奥斯陆/卑尔根)",
+    "name_de": "Norwegen (Oslo / Bergen)",
     "location": "挪威",
+    "location_de": "Norwegen",
     "months": [
       "Jul",
       "Aug"
     ],
     "type": "欧洲飞机",
+    "type_de": "Europa Flugreise",
     "reason": "在北威州夏季最热的一周前往挪威避暑，空气绝佳，峡湾游船极稳。",
+    "reason_de": "Flucht vor der Hitze im Hochsommer. Beste Luft, ruhige Fjord-Schifffahrten.",
     "howToGo": "DUS 飞 Oslo 约 2 小时",
+    "howToGo_de": "Flug ab DUS nach Oslo (ca. 2 Std.).",
     "cost": "挪威整体物价极高，去超市采购可以节约",
+    "cost_de": "Hohes Preisniveau, Selbstversorgung hilft Kosten zu sparen.",
     "budgetLevel": "稍高预算",
+    "budgetLevel_de": "Gehobenes Budget",
     "weather": "凉爽，最高 20度，需带春秋装",
+    "weather_de": "Kühler (max. 20 Grad), Übergangskleidung wichtig.",
     "toddlerFit": "北欧的母婴设施 (包括火车上的家庭车厢、无处不在的推车坡道、母婴室) 是全球顶尖级别，带娃绝不崩溃。",
+    "toddlerFit_de": "Weltklasse-Infrastruktur für Familien (Familien-Zugabteile, Rampen überall).",
     "difficulty": 2,
     "flyNotes": "极度舒适，北欧的机场设施是对背带和推车家长最大的安慰。",
+    "flyNotes_de": "Top-Flughafen-Ausstattung für Eltern.",
     "tags": [
       "室外",
       "躲避阴冷",
       "山地",
       "海边",
       "温馨飞行"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Abkühlung",
+      "Berge",
+      "Schifffahrt",
+      "Flugtauglich"
     ]
   },
   {
     "name": "Wasserski Wedau (Blue Beach)",
+    "name_de": "Wasserski Wedau - Blue Beach",
     "location": "Duisburg 湖边 沙滩人造浴场",
+    "location_de": "Duisburg Sechs-Seen-Platte",
     "months": [
       "Jul",
       "Aug"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "如果没有去海边，可以在 Duisburg 六湖区找到人工白沙滩的 Beach Club，极具度假风。",
+    "reason_de": "Urlaubsfeeling mit weißem Sandstrand direkt in Duisburg an der Sechs-Seen-Platte.",
     "howToGo": "自驾 30 分钟",
+    "howToGo_de": "30 Min. mit dem Auto.",
     "cost": "需要付少量入场费或饮品",
+    "cost_de": "Geringer Eintritt oder Mindestverzehr.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "艳阳天去最好，当做海边平替",
+    "weather_de": "Am besten an heißen Sonnentagen.",
     "toddlerFit": "大人喝咖啡，小孩挖沙玩水，注意防晒即可。",
+    "toddlerFit_de": "Sandstrand zum Buddeln, Flachwasser zum Planschen.",
     "difficulty": 1,
     "tags": [
       "室外",
       "半日游",
       "海边",
       "躺平"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Halbtagesausflug",
+      "Strand-Feeling",
+      "Entspannung"
     ]
   },
   {
     "name": "Tierpark Bochum",
+    "name_de": "Tierpark Bochum",
     "location": "Bochum (距 Essen 15 分钟)",
+    "location_de": "Bochum (ca. 15 Min. von Essen)",
     "months": [
       "May",
       "Jun",
@@ -321,64 +523,108 @@
       "Oct"
     ],
     "type": "本地/周边",
+    "type_de": "Lokal/Umgebung",
     "reason": "除了Zoom，Bochum这个小型动物园极大程度上弥补了Zoom耗时长的缺点，可以2小时刷完",
+    "reason_de": "Gute Alternative zur ZOOM Erlebniswelt: Kleiner, schneller zu besichtigen und sehr persönlich.",
     "howToGo": "自驾或火车极近",
+    "howToGo_de": "Sehr nah mit Auto oder Zug.",
     "cost": "极低",
+    "cost_de": "Sehr günstig.",
     "budgetLevel": "低预算",
+    "budgetLevel_de": "Geringes Budget",
     "weather": "晴天阴天皆可",
+    "weather_de": "Bei jedem Wetter gut.",
     "toddlerFit": "对幼童非常友好，没有过大高低落差，小型游乐场和企鹅馆极赞",
+    "toddlerFit_de": "Sehr kinderfreundlich, keine steilen Wege, toller Spielplatz und Pinguinbecken.",
     "difficulty": 1,
     "tags": [
       "室外",
       "半日游",
       "动物相关",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Halbtagesausflug",
+      "Zoo",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Münster & Allwetterzoo",
+    "name_de": "Münster & Allwetterzoo",
     "location": "明斯特 (距 Essen 1小时)",
+    "location_de": "Münster (ca. 1 Std. von Essen)",
     "months": [
       "Jul",
       "Aug",
       "Sep"
     ],
     "type": "全德短途",
+    "type_de": "Deutschland Kurzreise",
     "reason": "号称全天候动物园，长廊遮阳挡雨。古城骑自行车氛围极大，非常适合家庭周末轻度游。",
+    "reason_de": "Überdachte Gänge im Zoo schützen vor Sonne und Regen. Münster ist ideal für Radtouren mit Kindersitz.",
     "howToGo": "火车直达非常方便 (区域快车)，或自驾 1 小时。",
+    "howToGo_de": "Bequem mit dem RE oder 1 Std. Fahrt mit dem Auto.",
     "cost": "可高可低",
+    "cost_de": "Variable Kosten.",
     "budgetLevel": "中预算",
+    "budgetLevel_de": "Mittleres Budget",
     "weather": "夏季无论晴天或突然雷阵雨都能应付。",
+    "weather_de": "Allwettertauglich durch überdachte Zoowege.",
     "toddlerFit": "动物园里的长廊很绝；周边有超大湖面可作为散步基地。明斯特租个带拖车的自行车 (Fahrradanhänger) 带娃非常安逸",
+    "toddlerFit_de": "Überdachte Zoopfade, Aasee als Naherholungsgebiet, Fahrradanhänger-Miete empfohlen.",
     "difficulty": 1,
     "tags": [
       "室外",
       "动物相关",
       "周末游",
       "推车友好"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Zoo",
+      "Wochenendtrip",
+      "Kinderwagenfreundlich"
     ]
   },
   {
     "name": "Kopenhagen 哥本哈根",
+    "name_de": "Kopenhagen (Dänemark)",
     "location": "丹麦",
+    "location_de": "Dänemark",
     "months": [
       "Jul",
       "Aug"
     ],
     "type": "欧洲飞机",
+    "type_de": "Europa Flugreise",
     "reason": "夏天的哥本哈根是神一样的存在，极其松弛，且拥有历史悠久的趣伏里游乐园。",
+    "reason_de": "Entspanntes Kopenhagen im Sommer mit dem berühmten Tivoli-Garten.",
     "howToGo": "DUS 飞 CPH 约 1.5 小时，地铁从机场进城极方便",
+    "howToGo_de": "Flug ab DUS (nur 1,5 Std.), Flughafen-U-Bahn fährt direkt ins Zentrum.",
     "cost": "物价偏高，机票极近极便宜",
+    "cost_de": "Preiswertes Fliegen, hohes Preisniveau vor Ort.",
     "budgetLevel": "稍高预算",
+    "budgetLevel_de": "Gehobenes Budget",
     "weather": "20-22度黄金体感，夏天很舒服",
-    "toddlerFit": "童话王国的基建无敌友好。坐观光游船不累；到处是水和绿地，治安极好。",
+    "weather_de": "Sehr angenehm, ca. 20-22 Grad.",
+    "toddlerFit": "童话王国的基建无敌友好。坐观光游船不累；到处是水 and 绿地，治安极好。",
+    "toddlerFit_de": "Top-Infrastruktur für Kinder, Bootstouren und viel Grün.",
     "difficulty": 2,
     "flyNotes": "极短途飞行，出入机场动线顺滑，推车全程通畅。",
+    "flyNotes_de": "Kurzer Flug, reibungslose Übergänge am Flughafen.",
     "tags": [
       "室外",
       "躲避阴冷",
       "周末游",
       "温馨飞行"
+    ],
+    "tags_de": [
+      "Outdoor",
+      "Städtetrip",
+      "Wochenendtrip",
+      "Flugtauglich"
     ]
   }
 ]
